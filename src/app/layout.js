@@ -8,7 +8,7 @@ const shantellSans = Shantell_Sans({
 
 export const metadata = {
   title: "This is for you!",
-  description: "Just something simple, made with a lot of feeling."
+  description: "Just something simple and random"
 };
 
 export default function RootLayout({ children }) {

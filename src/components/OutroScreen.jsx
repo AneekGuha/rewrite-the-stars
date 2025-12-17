@@ -14,7 +14,7 @@ export default function OutroScreen() {
             >
                 {/* GIF */}
                 <motion.img
-                    src="/gifs/hug.gif"
+                    src="/gifs/dbaby.jpg"
                     alt="cute hug"
                     className="w-48 h-48 object-contain"
                     initial={{ opacity: 0, y: 10 }}

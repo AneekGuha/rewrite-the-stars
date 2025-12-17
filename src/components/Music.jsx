@@ -14,7 +14,7 @@ export default function Music({ shouldPlay }) {
 
     return (
         <audio ref={audioRef} preload="auto">
-            <source src="/audio/bg.mp3" type="audio/mpeg" />
+            <source src="/audio/bg.mpeg" type="audio/mpeg" />
         </audio>
     )
 }
